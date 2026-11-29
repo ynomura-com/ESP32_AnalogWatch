@@ -84,3 +84,6 @@ static const bool  STOP_AT_12_RAILWAY = true;    // 鉄道時計風の文字盤
 static const bool  STOP_AT_12_BLUE    = false;   // 青い文字盤
 static const float SWEEP_SECONDS      = 58.5f;   // 1周にかける秒数(残りの時間は12時で停止)
 ```
+## ライセンス
+
+[MIT License](./LICENSE) のもとで公開しています。
